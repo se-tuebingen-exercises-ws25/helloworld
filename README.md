@@ -28,7 +28,7 @@ $ sbt
 ```
 If everything goes well, you will be greeted with a prompt:
 ```
-[info] welcome to sbt 1.7.1 (Homebrew Java 19)
+[info] welcome to sbt 1.11.7 (Azul Systems, Inc. Java 17.0.3)
 [info] loading global plugins from /Users/jonathan/.sbt/1.0/plugins
 [info] loading project definition from /private/tmp/helloworld/project
 [info] loading settings for project helloworld from build.sbt ...
@@ -37,6 +37,7 @@ If everything goes well, you will be greeted with a prompt:
 [info] started sbt server
 sbt:helloworld>
 ```
+The Java versions and file paths might be different depending on your setup.
 Here you can run many different commands to interact with your program. The most important ones for now are
 
 - `run` -- this will run the program.
